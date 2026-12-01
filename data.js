@@ -22,12 +22,12 @@ window.NOTICE = {
           { type: "keys", items: [
             ["플로터", "림을 등지거나 옆으로 선 상태에서는 림 쪽으로 돌아선 뒤 슛, 일부 캐릭터 성공률 조정"],
             ["경기 템포", "턴 시작 3 · 2 · 1 카운트 대신 READY → START"],
-            ["3점슛", "앞을 막는 수비와 먼 거리 3점의 수비 방해가 강해짐"] ] },
+            ["3점슛", "슛 방해와 먼 거리 3점에서 수비의 영향이 강해짐"] ] },
           { type: "compare", eyebrow: "AT A GLANCE", label: "변경 전 vs 변경 후 한눈에 보기", head: ["구분", "변경 전", "변경 후"], rows: [
             ["림을 등진 플로터", "등진 채로 바로 슛", "림 쪽으로 돌아선 뒤 슛", "change"],
             ["플로터 성공률", "–", "일부 캐릭터 조정 (플로터 단원 표 참고)", "change"],
             ["턴 시작", "3 · 2 · 1 카운트", "READY → START", "up"],
-            ["앞을 막는 수비 (3점 점프슛)", "–", "조금 더 막기 쉬워짐 (퀵 포인트 포함)", "change"],
+            ["슛 방해 (3점 점프슛)", "–", "조금 더 막기 쉬워짐 (퀵 포인트 포함)", "change"],
             ["3점 라인 밖 먼 슛", "–", "멀수록 수비가 방해할 수 있는 거리가 넓어짐", "change"],
             ["2점 슛 · 슛 페이크", "–", "그대로", "keep"] ] } ] },
 
@@ -51,14 +51,14 @@ window.NOTICE = {
             ["적용 모드", "모든 모드에 적용됩니다."],
             ["START 전", "START 전에도 움직일 수 있습니다. 단, START 전에는 누구도 3점 라인을 넘을 수 없습니다."] ] } ] },
 
-      { id: "three", nav: "3점슛", title: "3점슛은 어떻게 바뀌나요?", q: "앞을 막는 수비와 먼 거리 3점에서 수비의 영향이 커집니다.",
+      { id: "three", nav: "3점슛", title: "3점슛은 어떻게 바뀌나요?", q: "슛 방해와 먼 거리 3점에서 수비의 영향이 커집니다.",
         blocks: [
           { type: "alert", text: "<b>개발팀 의도</b> 강력한 3점슛 공격을 억제하기 위해 3점슛 수비 저항의 거리와 강도를 조정합니다.<br>도움 수비수도 이전보다 더 강하게 3점슛을 견제할 수 있습니다." },
           { type: "facts", label: "변경 사항", items: [
-            ["앞을 막는 수비", "수비수가 앞에 서서 막고 있을 때 3점 점프슛이 조금 더 어려워집니다. 퀵 포인트 슛도 포함됩니다."],
+            ["슛 방해", "수비수가 블록하지 않고 앞에 있기만 해도 3점 점프슛이 조금 더 어려워집니다. 퀵 포인트 슛도 포함됩니다."],
             ["먼 거리 3점", "3점 라인 밖에서 쏘는 슛은 거리가 멀수록 수비가 방해할 수 있는 거리가 넓어집니다."] ] },
           { type: "facts", label: "유지 사항", items: [
-            ["손을 들고 막는 수비", "지금과 같습니다."],
+            ["블록", "지금과 같습니다."],
             ["2점 점프슛", "지금과 같습니다. 수비 방해 거리도 변화가 없습니다."],
             ["슛 페이크", "슛 페이크 패널티는 지금과 같습니다."] ] } ] },
 
@@ -89,12 +89,12 @@ window.NOTICE = {
           { type: "keys", items: [
             ["Floater", "With your back or side to the rim, your player turns to the rim first, then shoots. Floater success adjusted for some characters"],
             ["Game Tempo", "No more 3-2-1 at turn start, just READY then START"],
-            ["3-Point Shot", "Stronger contests from a defender in front and on long 3s"] ] },
+            ["3-Point Shot", "Stronger shot contests, including on long 3s"] ] },
           { type: "compare", eyebrow: "AT A GLANCE", label: "Before vs After", head: ["", "Before", "After"], rows: [
             ["Floater facing away", "Shoots right away", "Turns to the rim first, then shoots", "change"],
             ["Floater success rate", "–", "Adjusted for some characters (see the table in Floater)", "change"],
             ["Turn start", "3-2-1 countdown", "READY → START", "up"],
-            ["Defender in front (3-point jump shot)", "–", "A bit harder to make, includes Quick Point", "change"],
+            ["Shot contest (3-point jump shot)", "–", "A bit harder to make, includes Quick Point", "change"],
             ["Shots beyond the 3-point line", "–", "The farther the shot, the wider the contest range", "change"],
             ["2-point shots · Shot fake", "–", "No change", "keep"] ] } ] },
 
@@ -118,14 +118,14 @@ window.NOTICE = {
             ["Modes", "Every mode."],
             ["Before START", "You can still move before START, but no one can cross the 3-point line before START."] ] } ] },
 
-      { id: "three", nav: "3-Point Shot", title: "What changes for 3-point shots?", q: "Defenders in front and long 3s matter more.",
+      { id: "three", nav: "3-Point Shot", title: "What changes for 3-point shots?", q: "Shot contests and long 3s matter more.",
         blocks: [
           { type: "alert", text: "<b>Voice of the Devs</b> To keep strong 3-point shooters in check, the 3-point contest range and strength have been adjusted.<br>Help defenders can now contest more than before." },
           { type: "facts", label: "What changes", items: [
-            ["Defender in front", "3-point jump shots with a defender standing in front will be a bit harder to make. Includes Quick Point shots."],
+            ["Shot contest", "3-point jump shots will be a bit harder to make when a defender is in front, even without blocking. Includes Quick Point shots."],
             ["Long-range 3s", "For shots beyond the 3-point line, the farther the shot, the wider the contest range will be."] ] },
           { type: "facts", label: "What stays the same", items: [
-            ["Defender with hands up", "Same as before."],
+            ["Block", "Same as before."],
             ["2-point jump shots", "Same as before, including the contest range."],
             ["Shot fake", "The shot fake penalty is the same."] ] } ] },
 
@@ -156,12 +156,12 @@ window.NOTICE = {
           { type: "keys", items: [
             ["フローター", "リングに背を向けている・横向きのときは、リングの方を向いてからシュート。一部キャラクターの成功率を調整"],
             ["試合のテンポ", "ターン開始の 3・2・1 カウントの代わりに READY → START"],
-            ["3点シュート", "正面で守るディフェンスと遠い3点シュートへの守備の影響が強くなります"] ] },
+            ["3点シュート", "シュート妨害と遠い3点シュートへの守備の影響が強くなります"] ] },
           { type: "compare", eyebrow: "AT A GLANCE", label: "変更前・変更後", head: ["", "変更前", "変更後"], rows: [
             ["リングに背を向けたフローター", "そのままシュート", "リングの方を向いてからシュート", "change"],
             ["フローター成功率", "–", "一部キャラクターを調整（「フローター」の表を参照）", "change"],
             ["ターン開始", "3・2・1 カウント", "READY → START", "up"],
-            ["正面のディフェンス（3点ジャンプシュート）", "–", "少し決まりにくくなる（クイックポイントを含む）", "change"],
+            ["シュート妨害（3点ジャンプシュート）", "–", "少し決まりにくくなる（クイックポイントを含む）", "change"],
             ["3点ラインの外の遠いシュート", "–", "遠いほど守備が妨害できる距離が広がる", "change"],
             ["2点シュート・シュートフェイク", "–", "変更なし", "keep"] ] } ] },
 
@@ -185,14 +185,14 @@ window.NOTICE = {
             ["対象モード", "すべてのモードに適用されます。"],
             ["START の前", "START の前でも動けます。ただし START の前は誰も3点ラインを越えられません。"] ] } ] },
 
-      { id: "three", nav: "3点シュート", title: "3点シュートはどう変わりますか？", q: "正面のディフェンスと遠い3点シュートで守備の影響が大きくなります。",
+      { id: "three", nav: "3点シュート", title: "3点シュートはどう変わりますか？", q: "シュート妨害と遠い3点シュートで守備の影響が大きくなります。",
         blocks: [
           { type: "alert", text: "<b>開発チームの意図</b> 強力な3点シュートを抑えるため、3点シュートへの守備の影響範囲と強さを調整します。<br>ヘルプディフェンスも以前より強く3点シュートをけん制できます。" },
           { type: "facts", label: "変わること", items: [
-            ["正面のディフェンス", "ディフェンスが正面に立って守っているとき、3点ジャンプシュートが少し決まりにくくなります。クイックポイントのシュートも含まれます。"],
+            ["シュート妨害", "ディフェンスがブロックせず正面にいるだけでも、3点ジャンプシュートが少し決まりにくくなります。クイックポイントのシュートも含まれます。"],
             ["遠い3点シュート", "3点ラインの外から打つシュートは、遠いほど守備が妨害できる距離が広がります。"] ] },
           { type: "facts", label: "変わらないこと", items: [
-            ["手を上げたディフェンス", "これまでどおりです。"],
+            ["ブロック", "これまでどおりです。"],
             ["2点ジャンプシュート", "これまでどおりです。守備の妨害距離も変わりません。"],
             ["シュートフェイク", "シュートフェイクのペナルティはこれまでどおりです。"] ] } ] },
 

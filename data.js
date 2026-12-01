@@ -27,7 +27,7 @@ window.NOTICE = {
             ["림을 등진 플로터", "등진 채로 바로 슛", "림 쪽으로 돌아선 뒤 슛", "change"],
             ["플로터 성공률", "–", "일부 캐릭터 조정 (플로터 단원 표 참고)", "change"],
             ["턴 시작", "3 · 2 · 1 카운트", "READY → START", "up"],
-            ["수비 방해 (3점 점프슛)", "–", "조금 더 막기 쉬워짐 (퀵 포인트 포함)", "change"],
+            ["수비 측 이점 (3점 점프슛)", "–", "조금 더 막기 쉬워짐 (퀵 포인트 포함)", "change"],
             ["3점 라인 밖 먼 슛", "–", "멀수록 수비가 방해할 수 있는 거리가 넓어짐", "change"],
             ["2점 슛 · 슛 페이크", "–", "유지", "keep"] ] } ] },
 
@@ -55,7 +55,7 @@ window.NOTICE = {
         blocks: [
           { type: "alert", text: "<b>개발팀 의도</b> 강력한 3점슛 공격을 억제하기 위해 3점슛 수비 저항의 거리와 강도를 조정합니다.<br>도움 수비수도 이전보다 더 강하게 3점슛을 견제할 수 있습니다." },
           { type: "facts", label: "변경 사항", items: [
-            ["수비 방해", "수비수가 블록하지 않고 앞에 있기만 해도 3점 점프슛이 조금 더 어려워집니다. 퀵 포인트 슛도 포함됩니다."],
+            ["수비 측 이점", "수비수가 블록하지 않고 앞에 있기만 해도 3점 점프슛이 조금 더 어려워집니다. 퀵 포인트 슛도 포함됩니다."],
             ["먼 거리 3점", "3점 라인 밖에서 쏘는 슛은 거리가 멀수록 수비가 방해할 수 있는 거리가 넓어집니다."] ] },
           { type: "facts", label: "유지 사항", items: [
             ["블록", "지금과 같습니다."],
@@ -95,7 +95,7 @@ window.NOTICE = {
             ["Floater facing away", "Shoots right away", "Turns to the rim first, then shoots", "change"],
             ["Floater success rate", "–", "Adjusted for some characters (see the table in Floater)", "change"],
             ["Turn start", "3-2-1 countdown", "READY → START", "up"],
-            ["Defensive contest (3-point jump shot)", "–", "A bit harder to make, includes Quick Point", "change"],
+            ["Defender advantage (3-point jump shot)", "–", "A bit harder to make, includes Quick Point", "change"],
             ["Shots beyond the 3-point line", "–", "The farther the shot, the wider the contest range", "change"],
             ["2-point shots · Shot fake", "–", "No change", "keep"] ] } ] },
 
@@ -123,7 +123,7 @@ window.NOTICE = {
         blocks: [
           { type: "alert", text: "<b>Voice of the Devs</b> To keep strong 3-point shooters in check, the 3-point contest range and strength have been adjusted.<br>Help defenders can now contest more than before." },
           { type: "facts", label: "What changes", items: [
-            ["Defensive contest", "3-point jump shots will be a bit harder to make when a defender is in front, even without blocking. Includes Quick Point shots."],
+            ["Defender advantage", "3-point jump shots will be a bit harder to make when a defender is in front, even without blocking. Includes Quick Point shots."],
             ["Long-range 3s", "For shots beyond the 3-point line, the farther the shot, the wider the contest range will be."] ] },
           { type: "facts", label: "What stays the same", items: [
             ["Block", "Same as before."],
@@ -163,7 +163,7 @@ window.NOTICE = {
             ["リングに背を向けたフローター", "そのままシュート", "リングの方を向いてからシュート", "change"],
             ["フローター成功率", "–", "一部キャラクターを調整（「フローター」の表を参照）", "change"],
             ["ターン開始", "3・2・1 カウント", "READY → START", "up"],
-            ["守備妨害（3点ジャンプシュート）", "–", "少し決まりにくくなる（クイックポイントを含む）", "change"],
+            ["守備側の有利（3点ジャンプシュート）", "–", "少し決まりにくくなる（クイックポイントを含む）", "change"],
             ["3点ラインの外の遠いシュート", "–", "遠いほど守備が妨害できる距離が広がる", "change"],
             ["2点シュート・シュートフェイク", "–", "維持", "keep"] ] } ] },
 
@@ -191,7 +191,7 @@ window.NOTICE = {
         blocks: [
           { type: "alert", text: "<b>開発チームの意図</b> 強力な3点シュートを抑えるため、3点シュートへの守備の影響範囲と強さを調整します。<br>ヘルプディフェンスも以前より強く3点シュートをけん制できます。" },
           { type: "facts", label: "変わること", items: [
-            ["守備妨害", "ディフェンスがブロックせず正面にいるだけでも、3点ジャンプシュートが少し決まりにくくなります。クイックポイントのシュートも含まれます。"],
+            ["守備側の有利", "ディフェンスがブロックせず正面にいるだけでも、3点ジャンプシュートが少し決まりにくくなります。クイックポイントのシュートも含まれます。"],
             ["遠い3点シュート", "3点ラインの外から打つシュートは、遠いほど守備が妨害できる距離が広がります。"] ] },
           { type: "facts", label: "変わらないこと", items: [
             ["ブロック", "これまでどおりです。"],

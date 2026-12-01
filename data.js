@@ -60,7 +60,8 @@ window.NOTICE = {
           { type: "facts", label: "유지 사항", items: [
             ["블록", "지금과 같습니다."],
             ["2점 점프슛", "지금과 같습니다. 수비 방해 거리도 변화가 없습니다."],
-            ["슛 페이크", "슛 페이크 패널티는 지금과 같습니다."] ] } ] },
+            ["슛 페이크", "슛 페이크 패널티는 지금과 같습니다."] ],
+            note: "* 블록: 수비수가 손을 들고 뛰어올라 슛을 막는 동작입니다." } ] },
 
       { id: "video", nav: "영상", title: "영상으로 보기", q: "바뀌는 내용을 영상으로 확인하실 수 있습니다.",
         blocks: [
@@ -127,7 +128,8 @@ window.NOTICE = {
           { type: "facts", label: "What stays the same", items: [
             ["Block", "Same as before."],
             ["2-point jump shots", "Same as before, including the contest range."],
-            ["Shot fake", "The shot fake penalty is the same."] ] } ] },
+            ["Shot fake", "The shot fake penalty is the same."] ],
+            note: "* Block: the defender jumps with hands up to stop the shot." } ] },
 
       { id: "video", nav: "Video", title: "Watch the video", q: "See the changes in the video.",
         blocks: [
@@ -194,7 +196,8 @@ window.NOTICE = {
           { type: "facts", label: "変わらないこと", items: [
             ["ブロック", "これまでどおりです。"],
             ["2点ジャンプシュート", "これまでどおりです。守備の妨害距離も変わりません。"],
-            ["シュートフェイク", "シュートフェイクのペナルティはこれまでどおりです。"] ] } ] },
+            ["シュートフェイク", "シュートフェイクのペナルティはこれまでどおりです。"] ],
+            note: "* ブロック：ディフェンスが手を上げてジャンプし、シュートを防ぐ動作です。" } ] },
 
       { id: "video", nav: "動画", title: "動画で見る", q: "変更点を動画でご確認いただけます。",
         blocks: [

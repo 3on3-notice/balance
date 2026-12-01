@@ -925,7 +925,7 @@ function iconHTML(p) { return `<img src="img/thumb/${p.code}.jpg?v=1118b" alt=""
 const CMP_TAG = { up: { kr: "개선", en: "Improved", jp: "改善" }, change: { kr: "변경", en: "Changed", jp: "変更" }, keep: { kr: "유지", en: "Kept", jp: "維持" } };
 const MENU_PHOTO = { "PET LINEUP": "lineup", "ADOPT PET": "adopt", "PET HOUSE": "house", "PET COMBINATION": "combination" };
 const hasPhotoBlock = k => ((N[L] || {}).chapters || []).some(c => (c.blocks || []).some(b => b.photo === k && b.type !== "img" && b.type !== "alert"));
-const noteHTML = n => !n ? "" : (Array.isArray(n) ? n : [n]).filter(Boolean).map(x => `<p class="note">※ ${x}</p>`).join("");   // 여러 줄이면 ※ 줄마다
+const noteHTML = n => !n ? "" : (Array.isArray(n) ? n : [n]).filter(Boolean).map(x => `<p class="note">${/^[*※]/.test(x) ? x : "※ " + x}</p>`).join("");   // '*' 로 시작하면 그 표시 그대로(12/1 사용자 '*' 지정)   // 여러 줄이면 ※ 줄마다
 const descHTML = t => t ? `<p class="desc">${t}</p>` : "";
 function box(b, inner, cls) {
   const head = (b.eyebrow ? `<p class="eyb">${b.eyebrow}</p>` : "") + (b.label ? `<h3${b.eyebrow ? ' class="lg"' : ""}>${b.label}</h3>` : "");

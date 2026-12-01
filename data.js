@@ -27,8 +27,8 @@ window.NOTICE = {
             ["골대를 등진 플로터", "등진 채로 바로 슛", "골대 쪽으로 돌아선 뒤 슛", "change"],
             ["플로터 성공률", "–", "일부 캐릭터 조정 (플로터 단원 표 참고)", "change"],
             ["턴 시작", "3 · 2 · 1 카운트", "READY → START", "up"],
-            ["수비 측 이점 (3점 점프슛)", "–", "조금 더 막기 쉬워짐 (퀵 포인트 포함)", "change"],
-            ["3점 라인 밖 먼 슛", "–", "멀수록 수비가 방해할 수 있는 거리가 넓어짐", "change"],
+            ["수비 측 이점 (3점 슛)", "–", "성공률이 더 감소 (퀵 포인트 포함)", "change"],
+            ["3점 라인 밖 먼 슛", "–", "3점 라인에서 멀어질수록 수비수의 영향을 받는 거리가 넓어짐", "change"],
             ["2점 슛 · 슛 페이크", "–", "유지", "keep"] ] } ] },
 
       { id: "floater", nav: "플로터", title: "플로터는 어떻게 바뀌나요?", q: "골대를 보고 던지는 동작이 추가되고, 일부 캐릭터의 플로터 성공률이 조정됩니다.",
@@ -55,8 +55,8 @@ window.NOTICE = {
         blocks: [
           { type: "alert", text: "<b>개발팀 의도</b> 수비수를 의식하지 않는 3점슛들을 억제하기 위해 수비 저항의 거리와 강도를 조정합니다.<br>도움 수비수도 이전보다 더 강하게 3점슛을 견제할 수 있습니다." },
           { type: "facts", label: "변경 사항", items: [
-            ["수비 측 이점", "수비수 앞에서의 3점 점프슛이 조금 더 어려워집니다. 퀵 포인트 슛도 포함됩니다."],
-            ["먼 거리 3점", "3점 라인 밖에서 쏘는 슛은 거리가 멀수록 수비가 방해할 수 있는 거리가 길어집니다."] ] } ] },
+            ["수비 측 이점", "수비수가 앞에서 수비하고 있는 경우, 3점 슛의 성공률이 기존보다 더 감소합니다. 이 변경 사항은 퀵&nbsp;포인트에도 적용됩니다."],
+            ["먼 거리 3점", "3점 라인에서 멀어질수록 수비수의 영향을 받는 거리가 넓어집니다."] ] } ] },
 
       { id: "video", nav: "영상", title: "영상으로 보기", q: "바뀌는 내용을 영상으로 확인하실 수 있습니다.",
         blocks: [
@@ -90,8 +90,8 @@ window.NOTICE = {
             ["Floater facing away", "Shoots right away", "Turns to the rim first, then shoots", "change"],
             ["Floater success rate", "–", "Adjusted for some characters (see the table in Floater)", "change"],
             ["Turn start", "3-2-1 countdown", "READY → START", "up"],
-            ["Defender advantage (3-point jump shot)", "–", "A bit harder to make, includes Quick Point", "change"],
-            ["Shots beyond the 3-point line", "–", "The farther the shot, the wider the contest range", "change"],
+            ["Defender advantage (3-point shot)", "–", "Success rate reduced further, includes Quick Point", "change"],
+            ["Shots beyond the 3-point line", "–", "The farther from the line, the wider the defenders' range", "change"],
             ["2-point shots · Shot fake", "–", "No change", "keep"] ] } ] },
 
       { id: "floater", nav: "Floater", title: "What changes for Floaters?", q: "A new turn-to-the-rim motion, and Floater success adjusted for some characters.",
@@ -118,8 +118,8 @@ window.NOTICE = {
         blocks: [
           { type: "alert", text: "<b>Voice of the Devs</b> To keep 3-point shots that ignore the defender in check, the contest range and strength have been adjusted.<br>Help defenders can now contest more than before." },
           { type: "facts", label: "What changes", items: [
-            ["Defender advantage", "3-point jump shots in front of a defender will be a bit harder to make. Includes Quick Point shots."],
-            ["Long-range 3s", "For shots beyond the 3-point line, the farther the shot, the longer the contest range will be."] ] } ] },
+            ["Defender advantage", "When a defender is guarding from the front, the 3-point shot success rate is reduced further than before. This change also applies to Quick Point."],
+            ["Long-range 3s", "The farther the shooter is from the 3-point line, the wider the range in which defenders can affect the shot."] ] } ] },
 
       { id: "video", nav: "Video", title: "Watch the video", q: "See the changes in the video.",
         blocks: [
@@ -153,8 +153,8 @@ window.NOTICE = {
             ["リングに背を向けたフローター", "そのままシュート", "リングの方を向いてからシュート", "change"],
             ["フローター成功率", "–", "一部キャラクターを調整（「フローター」の表を参照）", "change"],
             ["ターン開始", "3・2・1 カウント", "READY → START", "up"],
-            ["守備側の有利（3点ジャンプシュート）", "–", "少し決まりにくくなる（クイックポイントを含む）", "change"],
-            ["3点ラインの外の遠いシュート", "–", "遠いほど守備が妨害できる距離が広がる", "change"],
+            ["守備側の有利（3点シュート）", "–", "成功率がさらに下がる（クイックポイントを含む）", "change"],
+            ["3点ラインの外の遠いシュート", "–", "ラインから離れるほどディフェンスの影響範囲が広がる", "change"],
             ["2点シュート・シュートフェイク", "–", "維持", "keep"] ] } ] },
 
       { id: "floater", nav: "フローター", title: "フローターはどう変わりますか？", q: "リングの方を向いてから投げる動作が加わり、一部キャラクターのフローター成功率が調整されます。",
@@ -181,8 +181,8 @@ window.NOTICE = {
         blocks: [
           { type: "alert", text: "<b>開発チームの意図</b> ディフェンスを意識しない3点シュートを抑えるため、守備による妨害の距離と強さを調整します。<br>ヘルプディフェンスも以前より強く3点シュートをけん制できます。" },
           { type: "facts", label: "変わること", items: [
-            ["守備側の有利", "ディフェンスの前での3点ジャンプシュートが少し決まりにくくなります。クイックポイントのシュートも含まれます。"],
-            ["遠い3点シュート", "3点ラインの外から打つシュートは、遠いほど守備が妨害できる距離が長くなります。"] ] } ] },
+            ["守備側の有利", "ディフェンスが正面で守っている場合、3点シュートの成功率がこれまでよりさらに下がります。この変更はクイックポイントにも適用されます。"],
+            ["遠い3点シュート", "3点ラインから離れるほど、ディフェンスが影響を与える範囲が広くなります。"] ] } ] },
 
       { id: "video", nav: "動画", title: "動画で見る", q: "変更点を動画でご確認いただけます。",
         blocks: [

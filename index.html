@@ -764,6 +764,10 @@ body[data-dir=prev] main{animation:inL .28s ease-out}
   .dh-t{left:16px;bottom:16px;gap:8px}.dh-t b{font-size:34px}.dh-no{font-size:34px}
   .dh img{right:-6%;height:125%;max-width:48%;object-fit:contain}
 }
+
+/* 표·목록 상자 아래 '*' 설명 줄: 위 칸들과 같은 구분선·간격으로(12/1 사용자 "위아래 정렬 봐야 돼") */
+.facts:has(+.note)>div:last-child{padding-bottom:12px}
+.facts+.note{margin-top:0;padding:12px 0 0;text-indent:0;border-top:1px solid rgba(255,255,255,.08);font-size:13px;line-height:1.6}
 </style>
 <script src="/common/hub.js" defer></script>
 </head>

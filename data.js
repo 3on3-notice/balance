@@ -29,7 +29,7 @@ window.NOTICE = {
             ["턴 시작", "3 · 2 · 1 카운트", "READY → START", "up"],
             ["슛 방해 (3점 점프슛)", "–", "조금 더 막기 쉬워짐 (퀵 포인트 포함)", "change"],
             ["3점 라인 밖 먼 슛", "–", "멀수록 수비가 방해할 수 있는 거리가 넓어짐", "change"],
-            ["2점 슛 · 슛 페이크", "–", "그대로", "keep"] ] } ] },
+            ["2점 슛 · 슛 페이크", "–", "유지", "keep"] ] } ] },
 
       { id: "floater", nav: "플로터", title: "플로터는 어떻게 바뀌나요?", q: "림을 보고 던지는 동작이 추가되고, 일부 캐릭터의 플로터 성공률이 조정됩니다.",
         blocks: [
@@ -38,9 +38,9 @@ window.NOTICE = {
             ["림을 등지거나 옆으로 섰을 때", "먼저 림 쪽으로 몸을 돌린 뒤 플로터를 던집니다."],
             ["이미 림을 보고 있을 때", "지금과 같이 바로 던집니다."],
             ["적용 스킬", "플로터 스킬에만 적용됩니다. 하이 플로터 · 플로터 페이크의 동작은 그대로입니다."] ] },
-          { type: "table", label: "캐릭터별 플로터 성공률", text: "플로터 · 플로터 페이크 성공률이 조정되는 캐릭터와 그대로인 캐릭터입니다.",
+          { type: "table", label: "캐릭터별 플로터 성공률", text: "플로터 · 플로터 페이크 성공률이 너프되는 캐릭터와 유지되는 캐릭터입니다.",
             head: ["구분", "캐릭터"],
-            rows: [["낮아짐", "캐롤리나 · 아일라 · 클로이 · 진저 · 바스키 · 안판"], ["그대로", "빅독 · 로이드 · 레베카 · 노아 · 제시"]],
+            rows: [["너프", "캐롤리나 · 아일라 · 클로이 · 진저 · 바스키 · 안판"], ["유지", "빅독 · 로이드 · 레베카 · 노아 · 제시"]],
             note: ["바스키는 플로터 스킬 Lv.3 ~ Lv.7 에서 오르는 성공률 보너스도 작아집니다."] } ] },
 
       { id: "tempo", nav: "경기 템포", title: "경기 템포는 어떻게 바뀌나요?", q: "턴을 시작할 때 기다리는 시간이 짧아집니다.",
@@ -106,9 +106,9 @@ window.NOTICE = {
             ["Back or side to the rim", "Your player turns to the rim first, then the Floater goes up."],
             ["Already facing the rim", "Same as before."],
             ["Applies to", "The Floater skill only. High Floater and Floater Fake motions stay the same."] ] },
-          { type: "table", label: "Floater success rate by character", text: "Characters whose Floater and Floater Fake success rate is adjusted, and characters with no change.",
+          { type: "table", label: "Floater success rate by character", text: "Characters whose Floater and Floater Fake success rate is nerfed, and characters with no change.",
             head: ["", "Characters"],
-            rows: [["Lower", "CAROLINA · AYLA · CHLOE · GINGER · BASKY · ANPAN"], ["No change", "BIG DOG · LYOID · REBECCA · NOAH · JESSIE"]],
+            rows: [["Nerf", "CAROLINA · AYLA · CHLOE · GINGER · BASKY · ANPAN"], ["No change", "BIG DOG · LYOID · REBECCA · NOAH · JESSIE"]],
             note: ["BASKY also gets a smaller success bonus at Floater skill Lv.3 to Lv.7."] } ] },
 
       { id: "tempo", nav: "Game Tempo", title: "What changes for game tempo?", q: "Less waiting at the start of each turn.",
@@ -165,7 +165,7 @@ window.NOTICE = {
             ["ターン開始", "3・2・1 カウント", "READY → START", "up"],
             ["シュート妨害（3点ジャンプシュート）", "–", "少し決まりにくくなる（クイックポイントを含む）", "change"],
             ["3点ラインの外の遠いシュート", "–", "遠いほど守備が妨害できる距離が広がる", "change"],
-            ["2点シュート・シュートフェイク", "–", "変更なし", "keep"] ] } ] },
+            ["2点シュート・シュートフェイク", "–", "維持", "keep"] ] } ] },
 
       { id: "floater", nav: "フローター", title: "フローターはどう変わりますか？", q: "リングの方を向いてから投げる動作が加わり、一部キャラクターのフローター成功率が調整されます。",
         blocks: [
@@ -174,9 +174,9 @@ window.NOTICE = {
             ["背中・横向きのとき", "まずリングの方を向いてからフローターを投げます。"],
             ["リングを向いているとき", "これまでどおりです。"],
             ["対象スキル", "フロータースキルのみです。ハイフローター・フローターフェイクの動作は変わりません。"] ] },
-          { type: "table", label: "キャラクター別のフローター成功率", text: "フローター・フローターフェイクの成功率が調整されるキャラクターと、変わらないキャラクターです。",
+          { type: "table", label: "キャラクター別のフローター成功率", text: "フローター・フローターフェイクの成功率がナーフされるキャラクターと、維持されるキャラクターです。",
             head: ["", "キャラクター"],
-            rows: [["下がる", "カロリーナ・アイラ・クロイ・ジンジャー・バスキー・アンパン"], ["変更なし", "ビッグドッグ・ロイド・レベッカ・ノア・ジェシー"]],
+            rows: [["ナーフ", "カロリーナ・アイラ・クロイ・ジンジャー・バスキー・アンパン"], ["維持", "ビッグドッグ・ロイド・レベッカ・ノア・ジェシー"]],
             note: ["バスキーはフロータースキル Lv.3～Lv.7 で上がる成功率ボーナスも小さくなります。"] } ] },
 
       { id: "tempo", nav: "試合のテンポ", title: "試合のテンポはどう変わりますか？", q: "ターン開始の待ち時間が短くなります。",
